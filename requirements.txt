@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]  # For JWT
+passlib[bcrypt]            # For password hashing
+python-multipart
+spacy                      # For local NLP
+PyPDF2                     # Real PDF reading
+google-generativeai        # Keeping only for summarization
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+spacy
+google-generativeai
+python-dotenv
+sqlalchemy
+pydantic
+pandas 
